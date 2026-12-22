@@ -2,7 +2,7 @@
 let tasks = [
   {
     id: 1,
-    title: "Set up project",
+    title: "Set up project Mudassir",
     description: "Create backend and frontend folder structure",
     status: "done",
     priority: "high",
